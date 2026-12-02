@@ -1,43 +1,31 @@
 site_name: DataGEMS Dataset Linking Documentation
-site_url: https://datagems-eosc.github.io/dataset-linking/
-repo_url: https://github.com/datagems-eosc/dataset-linking/
+site_url: https://datagems-eosc.github.io/dataset-linking-docs/
+repo_url: https://github.com/datagems-eosc/dataset-linking-docs/
 
 nav:
   - Overview: index.md
   - System:
-    - Architecture: architecture.md
+      - Architecture: architecture.md
   - API:
-    - Overview: api-overview.md
-    - OpenAPI: openapi.md
+      - Overview: api-overview.md
   - Analysis:
-    - Similarity and Composites: similarity.md
-    - Graph Output: graph-output.md
+      - Similarity and Composites: similarity.md
+      - Graph Output: graph-output.md
   - Material:
-    - Onboarding: onboarding.md
-    - FAQ & Known Issues: faq.md
-  - License: license.md
+      - Onboarding: onboarding.md
   - Home: https://datagems-eosc.github.io/
 
 theme:
   name: material
-  favicon: images/favicon.jpg
-  logo: images/datagems-portal-icon.png
   icon:
     repo: fontawesome/brands/github
-  custom_dir: overrides
   features:
     - navigation.path
     - navigation.top
 
-extra_css:
-  - stylesheets/custom-footer.css
-  - stylesheets/mkdocsoad.css
-
 plugins:
   - search
   - mike
-  - neoteroi.mkdocsoad:
-      use_pymdownx: true
 
 markdown_extensions:
   - pymdownx.details
